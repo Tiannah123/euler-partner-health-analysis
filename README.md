@@ -3,7 +3,7 @@
 How I would measure customer health, retention and activation at a partner relationship management (PRM) company,
 built as a working project for EULER's Data Analyst role.
 
-**Read the report:** open `report.html` (one page, charts included).
+**Read the report:** https://tiannah123.github.io/euler-partner-health-analysis/ (one page, charts included). Also in `report.html`.
 
 > **About the data:** EULER's data is private, so this project uses a realistic **simulated** dataset
 > (420 B2B customers, 8,450 customer-months, 541 renewal decisions) shaped around the partner lifecycle a PRM product
