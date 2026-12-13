@@ -1,0 +1,421 @@
+customer_id,plan,segment,primary_program,signup_month,starting_arr,crm_connected_month,first_partner_invited_month,first_deal_month,first_payout_month,stripe_connected
+C0001,Growth,Data & AI,Co-sell,2024-11,13900.0,2025-04,2025-05,,,False
+C0002,Starter,Cybersecurity,Referral,2024-05,7700.0,2024-06,2024-09,2024-11,2025-01,True
+C0003,Starter,SaaS,Referral,2025-06,5700.0,,,,,False
+C0004,Starter,Cybersecurity,Co-sell,2024-11,8100.0,,,,,False
+C0005,Starter,Cybersecurity,Co-sell,2024-05,6100.0,2024-06,2024-06,2024-06,2024-07,True
+C0006,Growth,Cybersecurity,Referral,2025-11,23800.0,2026-03,,,,False
+C0007,Growth,Cybersecurity,Referral,2025-08,23900.0,2026-01,2026-03,2026-05,2026-07,True
+C0008,Starter,Fintech,Reseller,2024-06,5400.0,2024-07,2024-09,2024-09,2024-10,True
+C0009,Starter,Marketing tech,Referral,2024-05,5700.0,,,,,False
+C0010,Growth,Marketing tech,Reseller,2025-01,18200.0,2025-03,2025-07,,,False
+C0011,Enterprise,Data & AI,Co-sell,2024-12,59100.0,,,,,False
+C0012,Starter,SaaS,Referral,2025-04,5500.0,2025-05,2025-09,2025-09,2025-11,False
+C0013,Growth,Marketing tech,Co-sell,2025-07,21500.0,2025-10,2025-10,2026-01,2026-04,False
+C0014,Starter,SaaS,Affiliate,2024-09,4700.0,2024-09,2025-01,2025-06,,False
+C0015,Growth,SaaS,Reseller,2024-01,18100.0,2024-04,2024-04,2024-05,2024-06,False
+C0016,Starter,Cybersecurity,Referral,2024-08,6700.0,,,,,False
+C0017,Starter,Marketing tech,Referral,2025-11,9100.0,2025-12,2026-01,2026-02,2026-05,True
+C0018,Starter,Fintech,Referral,2024-04,4400.0,2024-05,2024-05,2024-05,2024-08,False
+C0019,Growth,Data & AI,Reseller,2024-03,12600.0,,,,,False
+C0020,Starter,Fintech,Affiliate,2024-09,7300.0,2024-11,2024-12,2024-12,2025-02,True
+C0021,Starter,SaaS,Reseller,2024-07,5400.0,2024-10,2024-10,,,False
+C0022,Enterprise,Data & AI,Referral,2024-04,82500.0,2024-05,2024-05,2024-06,2024-08,True
+C0023,Starter,Marketing tech,Co-sell,2024-07,8100.0,2024-07,2024-09,2024-10,2025-01,False
+C0024,Starter,Fintech,Referral,2025-03,9700.0,2025-03,2025-04,2025-04,2025-07,True
+C0025,Enterprise,Marketing tech,Reseller,2025-08,68500.0,2026-01,2026-03,2026-03,,False
+C0026,Enterprise,SaaS,Co-sell,2024-07,98600.0,2024-08,2024-08,,,False
+C0027,Growth,Fintech,Co-sell,2025-08,16600.0,2025-11,,,,False
+C0028,Enterprise,Marketing tech,Affiliate,2024-01,61200.0,,,,,False
+C0029,Growth,Fintech,Referral,2025-12,10500.0,2026-03,2026-03,,,False
+C0030,Enterprise,Data & AI,Referral,2025-06,45100.0,,,,,False
+C0031,Starter,Marketing tech,Affiliate,2024-01,7200.0,2024-02,,,,False
+C0032,Starter,Cybersecurity,Co-sell,2024-08,6400.0,2024-08,2024-08,,,False
+C0033,Starter,Marketing tech,Referral,2024-04,4300.0,2024-06,2024-08,2024-10,2025-01,True
+C0034,Starter,Marketing tech,Co-sell,2024-07,4900.0,2024-07,2024-08,2025-01,2025-04,True
+C0035,Growth,SaaS,Affiliate,2024-06,19700.0,,,,,False
+C0036,Growth,Marketing tech,Co-sell,2024-12,17200.0,2024-12,2024-12,2025-05,2025-06,False
+C0037,Starter,SaaS,Co-sell,2025-07,11500.0,2025-09,2025-09,,,False
+C0038,Starter,Marketing tech,Affiliate,2024-06,6900.0,2024-06,2024-07,2024-08,2024-11,True
+C0039,Starter,Fintech,Reseller,2025-05,5200.0,2025-05,2025-08,2025-10,,False
+C0040,Enterprise,SaaS,Referral,2025-03,53000.0,2025-03,2025-04,2025-04,,False
+C0041,Enterprise,Fintech,Referral,2024-05,57000.0,,,,,False
+C0042,Starter,Cybersecurity,Co-sell,2024-06,5500.0,2024-09,2024-12,2025-01,,False
+C0043,Starter,Fintech,Reseller,2024-09,4600.0,,,,,False
+C0044,Growth,Cybersecurity,Referral,2025-02,24700.0,,,,,False
+C0045,Starter,Cybersecurity,Referral,2025-03,7100.0,2025-04,2025-06,2025-10,2026-01,True
+C0046,Enterprise,Fintech,Affiliate,2025-03,44400.0,2025-03,2025-03,2025-07,2025-08,False
+C0047,Starter,Fintech,Referral,2024-06,7500.0,2024-08,2024-08,2024-08,,False
+C0048,Starter,Fintech,Reseller,2025-11,7900.0,2025-11,2026-01,2026-04,2026-05,True
+C0049,Growth,SaaS,Referral,2025-04,18600.0,2025-04,2025-07,2025-09,2025-10,True
+C0050,Starter,Fintech,Co-sell,2025-02,5200.0,2025-03,2025-05,2025-06,2025-07,True
+C0051,Growth,Marketing tech,Co-sell,2024-01,19300.0,,,,,False
+C0052,Growth,Data & AI,Referral,2024-09,24200.0,2024-11,2024-11,2025-01,2025-03,True
+C0053,Starter,SaaS,Referral,2024-02,7600.0,2024-04,,,,False
+C0054,Growth,Marketing tech,Affiliate,2025-05,17500.0,2025-05,2025-07,2025-10,2026-01,True
+C0055,Starter,SaaS,Co-sell,2024-05,5200.0,,,,,False
+C0056,Growth,SaaS,Referral,2025-03,16600.0,2025-04,2025-05,2025-09,2025-11,True
+C0057,Growth,Data & AI,Reseller,2025-10,16400.0,2025-10,2025-10,2025-10,2025-11,False
+C0058,Growth,Fintech,Affiliate,2025-10,15100.0,2025-11,2026-03,2026-07,2026-08,False
+C0059,Growth,Data & AI,Referral,2025-12,17300.0,2026-02,2026-02,,,False
+C0060,Enterprise,Fintech,Reseller,2024-08,42900.0,2024-10,2024-11,2024-12,2025-02,True
+C0061,Starter,Cybersecurity,Reseller,2025-06,9200.0,2025-07,2025-07,2025-07,2025-09,True
+C0062,Enterprise,Data & AI,Reseller,2025-03,85700.0,2025-05,,,,False
+C0063,Growth,SaaS,Co-sell,2025-10,19000.0,2025-12,2026-01,2026-03,2026-06,True
+C0064,Growth,Marketing tech,Affiliate,2025-08,11100.0,2025-11,2025-11,2025-11,,False
+C0065,Enterprise,SaaS,Referral,2024-02,101400.0,2024-04,2024-04,,,False
+C0066,Growth,Marketing tech,Affiliate,2024-12,18300.0,,,,,False
+C0067,Starter,Marketing tech,Affiliate,2024-09,6600.0,,,,,False
+C0068,Growth,Data & AI,Referral,2024-11,21000.0,2025-01,2025-01,2025-06,2025-09,True
+C0069,Starter,Data & AI,Reseller,2024-03,6400.0,2024-03,2024-07,,,False
+C0070,Starter,Cybersecurity,Referral,2024-03,7500.0,2024-03,2024-03,,,False
+C0071,Starter,Cybersecurity,Reseller,2024-03,4100.0,2024-05,2024-05,2024-06,2024-09,True
+C0072,Starter,Fintech,Referral,2025-12,6300.0,2025-12,2025-12,2026-02,2026-05,True
+C0073,Growth,Data & AI,Co-sell,2025-08,16000.0,2025-08,2025-08,2025-10,2025-11,False
+C0074,Starter,Marketing tech,Co-sell,2025-06,6000.0,2025-07,2025-08,2025-08,2025-11,True
+C0075,Starter,Data & AI,Affiliate,2024-05,4600.0,2024-07,2024-08,2024-10,2024-12,True
+C0076,Growth,Marketing tech,Affiliate,2024-09,19400.0,2024-10,2025-01,,,False
+C0077,Growth,Fintech,Referral,2025-08,12200.0,2025-11,,,,False
+C0078,Starter,Cybersecurity,Referral,2024-06,7200.0,2024-07,2024-09,2025-01,2025-03,True
+C0079,Growth,Data & AI,Referral,2024-11,22500.0,2024-11,2024-11,,,False
+C0080,Starter,Cybersecurity,Reseller,2024-01,4300.0,2024-01,2024-05,2024-05,2024-07,False
+C0081,Growth,Marketing tech,Co-sell,2025-04,18500.0,2025-06,2025-08,,,False
+C0082,Growth,Marketing tech,Co-sell,2024-09,13400.0,,,,,False
+C0083,Growth,SaaS,Reseller,2024-11,21400.0,2024-12,2024-12,2025-02,,False
+C0084,Growth,Data & AI,Co-sell,2024-04,20100.0,2024-05,2024-08,2024-08,2024-09,True
+C0085,Enterprise,Data & AI,Co-sell,2025-03,57200.0,2025-06,2025-06,,,False
+C0086,Starter,Marketing tech,Affiliate,2024-11,5700.0,2024-11,2024-12,2025-04,,False
+C0087,Enterprise,Marketing tech,Co-sell,2025-10,73800.0,2025-11,2026-04,2026-07,2026-08,False
+C0088,Enterprise,SaaS,Referral,2024-03,70000.0,2024-03,2024-03,2024-04,2024-05,True
+C0089,Starter,SaaS,Reseller,2024-10,6800.0,,,,,False
+C0090,Starter,Fintech,Referral,2024-08,4300.0,2024-08,2024-08,2024-09,2024-10,True
+C0091,Growth,Fintech,Referral,2025-11,12500.0,2025-11,,,,False
+C0092,Starter,Data & AI,Reseller,2024-04,6700.0,2024-05,2024-05,2024-05,,False
+C0093,Starter,Fintech,Reseller,2024-10,6300.0,2024-11,2025-02,,,False
+C0094,Enterprise,Marketing tech,Referral,2025-11,65200.0,2026-02,2026-02,2026-02,2026-04,False
+C0095,Enterprise,SaaS,Referral,2024-01,69900.0,2024-02,2024-07,2024-12,2025-03,True
+C0096,Enterprise,Marketing tech,Referral,2024-01,75300.0,2024-02,2024-02,2024-03,2024-04,True
+C0097,Starter,Marketing tech,Referral,2024-11,6600.0,2025-01,2025-04,,,False
+C0098,Starter,Fintech,Referral,2024-04,4900.0,2024-08,2024-12,,,False
+C0099,Starter,Fintech,Reseller,2024-01,9700.0,2024-03,2024-03,2024-04,2024-06,False
+C0100,Starter,Marketing tech,Referral,2024-06,5900.0,2024-06,2024-09,,,False
+C0101,Growth,Marketing tech,Co-sell,2025-10,16900.0,2025-12,2026-01,,,False
+C0102,Enterprise,Data & AI,Co-sell,2024-06,83400.0,2024-07,,,,False
+C0103,Growth,SaaS,Referral,2025-07,20600.0,2025-08,2025-10,2025-11,2026-02,True
+C0104,Starter,Cybersecurity,Reseller,2025-02,8900.0,,,,,False
+C0105,Starter,Cybersecurity,Referral,2025-03,7200.0,2025-03,2025-03,,,False
+C0106,Enterprise,Fintech,Referral,2024-06,86300.0,2024-07,2024-09,,,False
+C0107,Starter,Marketing tech,Referral,2024-02,4400.0,,,,,False
+C0108,Starter,Data & AI,Reseller,2025-03,6000.0,2025-03,2025-05,2025-06,2025-07,True
+C0109,Starter,Marketing tech,Reseller,2025-05,6600.0,2025-05,2025-07,2025-07,2025-10,True
+C0110,Growth,SaaS,Reseller,2024-10,17700.0,2024-11,2024-12,,,False
+C0111,Starter,Fintech,Reseller,2024-11,6100.0,2025-01,2025-01,,,False
+C0112,Starter,Cybersecurity,Referral,2024-09,5200.0,2024-11,2024-11,,,False
+C0113,Growth,Data & AI,Reseller,2025-07,19400.0,2025-07,2025-08,2025-08,2025-11,True
+C0114,Starter,Data & AI,Referral,2024-09,5600.0,2024-12,2025-03,2025-04,2025-07,True
+C0115,Starter,Fintech,Referral,2025-11,3800.0,2026-02,2026-05,,,False
+C0116,Starter,Cybersecurity,Reseller,2025-07,7200.0,2025-07,2025-07,2025-09,2025-12,True
+C0117,Starter,Data & AI,Co-sell,2024-05,5600.0,,,,,False
+C0118,Enterprise,Cybersecurity,Co-sell,2025-07,79100.0,2025-08,2025-08,,,False
+C0119,Growth,Fintech,Referral,2025-07,22000.0,,,,,False
+C0120,Starter,Cybersecurity,Referral,2025-04,3900.0,2025-04,2025-06,2025-09,2025-10,True
+C0121,Starter,SaaS,Referral,2024-09,3900.0,2024-10,2025-01,,,False
+C0122,Starter,Marketing tech,Affiliate,2024-11,5600.0,2024-12,2024-12,2025-01,2025-02,False
+C0123,Starter,Fintech,Reseller,2024-08,7000.0,2024-10,2024-10,2024-10,2025-01,True
+C0124,Growth,SaaS,Referral,2024-05,13800.0,,,,,False
+C0125,Starter,SaaS,Co-sell,2025-06,6900.0,2025-06,2025-06,2025-08,2025-11,True
+C0126,Starter,SaaS,Reseller,2025-09,5500.0,2026-01,2026-01,,,False
+C0127,Growth,Data & AI,Reseller,2024-12,18800.0,2025-01,2025-01,,,False
+C0128,Growth,Cybersecurity,Reseller,2024-11,17400.0,2024-12,,,,False
+C0129,Starter,Cybersecurity,Co-sell,2024-06,5200.0,2024-07,2024-10,,,False
+C0130,Enterprise,Cybersecurity,Co-sell,2025-09,35300.0,2025-12,2025-12,2025-12,2026-02,True
+C0131,Enterprise,Data & AI,Affiliate,2025-05,54500.0,2025-05,2025-05,2025-07,2025-10,False
+C0132,Growth,SaaS,Referral,2025-05,17000.0,2025-06,2025-06,2025-07,2025-09,False
+C0133,Growth,Cybersecurity,Affiliate,2025-01,10000.0,2025-02,2025-04,2025-05,2025-07,False
+C0134,Starter,Cybersecurity,Reseller,2025-09,5600.0,2025-12,2025-12,2026-05,2026-07,False
+C0135,Starter,Marketing tech,Referral,2024-02,9100.0,2024-05,2024-05,2024-05,2024-07,True
+C0136,Enterprise,Fintech,Co-sell,2024-01,57200.0,2024-01,2024-05,2024-07,,False
+C0137,Starter,Data & AI,Referral,2025-01,5500.0,2025-01,2025-01,2025-01,2025-04,True
+C0138,Starter,Data & AI,Reseller,2025-02,8600.0,2025-06,2025-06,2025-07,2025-10,True
+C0139,Growth,Cybersecurity,Reseller,2025-06,15800.0,2025-06,2025-08,2025-12,2026-03,False
+C0140,Growth,SaaS,Referral,2024-01,17500.0,2024-01,2024-03,2024-03,2024-06,True
+C0141,Growth,Marketing tech,Co-sell,2025-12,12700.0,2026-05,,,,False
+C0142,Starter,Cybersecurity,Referral,2024-08,7600.0,2024-09,2024-09,2024-12,2025-01,True
+C0143,Growth,Cybersecurity,Co-sell,2025-02,13800.0,2025-05,2025-09,2025-11,2026-02,True
+C0144,Enterprise,Cybersecurity,Referral,2025-10,56100.0,,,,,False
+C0145,Enterprise,Marketing tech,Referral,2025-03,67900.0,2025-04,2025-04,2025-04,2025-07,True
+C0146,Starter,Fintech,Referral,2024-03,6800.0,,,,,False
+C0147,Growth,SaaS,Reseller,2025-04,14300.0,2025-04,2025-04,2025-05,,False
+C0148,Starter,Data & AI,Referral,2024-04,8400.0,2024-05,2024-05,,,False
+C0149,Starter,Marketing tech,Co-sell,2024-12,4200.0,2025-02,2025-03,,,False
+C0150,Starter,Data & AI,Referral,2025-04,4700.0,2025-05,2025-07,2025-08,,False
+C0151,Starter,Fintech,Affiliate,2024-12,7100.0,2025-03,2025-03,,,False
+C0152,Starter,Fintech,Affiliate,2025-12,5800.0,2026-02,2026-07,,,False
+C0153,Starter,Marketing tech,Co-sell,2025-10,5100.0,2025-10,2026-03,2026-05,2026-06,True
+C0154,Starter,Marketing tech,Co-sell,2024-11,3900.0,,,,,False
+C0155,Starter,Data & AI,Referral,2025-12,7500.0,2025-12,2025-12,2025-12,2026-03,False
+C0156,Growth,Marketing tech,Reseller,2024-04,18100.0,2024-06,2024-07,2024-07,2024-08,False
+C0157,Starter,Fintech,Co-sell,2024-02,9000.0,2024-03,,,,False
+C0158,Starter,Cybersecurity,Reseller,2025-02,6100.0,2025-02,2025-02,2025-03,2025-06,False
+C0159,Starter,Fintech,Referral,2024-11,8300.0,2024-12,2024-12,2025-04,2025-05,True
+C0160,Starter,Fintech,Referral,2025-02,6000.0,2025-02,2025-04,,,False
+C0161,Starter,Fintech,Co-sell,2025-11,6100.0,2025-12,2025-12,2026-02,2026-04,True
+C0162,Starter,Data & AI,Co-sell,2024-11,5300.0,2025-04,2025-04,2025-08,,False
+C0163,Starter,Data & AI,Referral,2024-11,5800.0,2024-12,2024-12,2024-12,2025-02,False
+C0164,Growth,Data & AI,Referral,2025-06,11800.0,2025-11,2025-12,2026-01,,False
+C0165,Starter,Cybersecurity,Reseller,2025-04,7000.0,2025-06,2025-06,,,False
+C0166,Enterprise,Data & AI,Co-sell,2024-10,60300.0,,,,,False
+C0167,Growth,Marketing tech,Reseller,2025-02,14000.0,2025-04,2025-04,2025-06,2025-07,True
+C0168,Enterprise,Cybersecurity,Referral,2024-12,42600.0,2025-02,2025-04,2025-07,2025-09,True
+C0169,Starter,Cybersecurity,Co-sell,2025-03,6300.0,2025-08,2025-10,2026-01,2026-02,True
+C0170,Growth,SaaS,Co-sell,2024-02,36100.0,2024-03,2024-04,2024-05,2024-06,True
+C0171,Enterprise,Marketing tech,Co-sell,2024-10,56600.0,,,,,False
+C0172,Growth,Data & AI,Co-sell,2025-05,16000.0,2025-08,2025-08,,,False
+C0173,Starter,Cybersecurity,Referral,2025-08,5800.0,2025-09,2026-01,,,False
+C0174,Growth,Marketing tech,Reseller,2024-12,14100.0,2025-05,2025-05,2025-05,2025-07,True
+C0175,Starter,SaaS,Reseller,2024-01,5000.0,2024-01,2024-05,,,False
+C0176,Starter,Cybersecurity,Reseller,2024-08,5700.0,2024-09,2024-09,2024-11,2024-12,True
+C0177,Growth,Cybersecurity,Referral,2024-01,13000.0,2024-06,2024-10,2025-01,2025-03,True
+C0178,Growth,Marketing tech,Affiliate,2024-04,29100.0,2024-04,2024-04,2024-07,2024-09,True
+C0179,Enterprise,Cybersecurity,Referral,2024-10,62500.0,,,,,False
+C0180,Enterprise,Marketing tech,Affiliate,2024-07,46000.0,2024-07,2024-07,2024-12,2025-02,True
+C0181,Growth,Marketing tech,Referral,2025-05,17400.0,2025-05,2025-06,,,False
+C0182,Growth,Cybersecurity,Reseller,2025-04,19400.0,,,,,False
+C0183,Starter,Data & AI,Co-sell,2025-01,4400.0,2025-01,2025-01,2025-03,2025-05,False
+C0184,Starter,Marketing tech,Reseller,2024-08,5300.0,,,,,False
+C0185,Growth,Data & AI,Referral,2024-09,14700.0,2024-09,2024-11,2024-11,2025-01,True
+C0186,Growth,Marketing tech,Referral,2025-07,19200.0,2025-10,2025-10,2025-11,2026-02,False
+C0187,Growth,Cybersecurity,Affiliate,2025-09,13400.0,,,,,False
+C0188,Starter,Data & AI,Affiliate,2025-08,5100.0,2025-09,2025-09,2025-09,2025-11,True
+C0189,Growth,SaaS,Affiliate,2024-07,19200.0,2024-07,2024-09,2024-11,2025-01,False
+C0190,Growth,Fintech,Affiliate,2025-01,30600.0,2025-03,2025-06,,,False
+C0191,Starter,Data & AI,Affiliate,2024-12,4600.0,,,,,False
+C0192,Starter,Data & AI,Referral,2025-08,7700.0,2025-08,2025-10,2025-10,2025-12,True
+C0193,Growth,Marketing tech,Co-sell,2024-06,20000.0,,,,,False
+C0194,Growth,Cybersecurity,Co-sell,2025-01,19700.0,2025-01,2025-01,2025-06,2025-07,True
+C0195,Starter,Marketing tech,Affiliate,2024-03,5800.0,2024-03,2024-05,2024-10,,False
+C0196,Enterprise,Data & AI,Referral,2024-02,56800.0,2024-04,2024-04,2024-04,2024-07,False
+C0197,Growth,Fintech,Reseller,2024-07,12000.0,2024-11,2024-12,2025-04,2025-06,False
+C0198,Starter,Fintech,Referral,2025-08,7400.0,2025-08,2025-09,2025-09,2025-10,True
+C0199,Growth,Data & AI,Reseller,2025-10,17100.0,2026-01,2026-02,2026-07,2026-10,False
+C0200,Growth,Fintech,Co-sell,2025-09,19700.0,2025-11,2025-11,2026-01,2026-02,False
+C0201,Starter,Data & AI,Referral,2024-06,7100.0,2024-06,2024-07,,,False
+C0202,Growth,Fintech,Affiliate,2025-05,18300.0,,,,,False
+C0203,Enterprise,Cybersecurity,Co-sell,2025-08,43800.0,2025-08,2026-01,,,False
+C0204,Growth,Data & AI,Referral,2025-10,17700.0,2025-10,2025-10,2025-12,2026-01,True
+C0205,Starter,Fintech,Reseller,2024-06,5700.0,2024-06,,,,False
+C0206,Growth,SaaS,Referral,2025-12,21400.0,2025-12,2026-04,2026-04,2026-07,True
+C0207,Starter,Data & AI,Reseller,2025-04,5600.0,2025-06,2025-08,,,False
+C0208,Enterprise,Cybersecurity,Affiliate,2024-03,48400.0,2024-05,,,,False
+C0209,Growth,Data & AI,Reseller,2025-09,24400.0,2025-11,2025-12,2026-04,2026-06,True
+C0210,Starter,Fintech,Co-sell,2024-03,4900.0,2024-03,2024-06,2024-08,2024-09,False
+C0211,Starter,Data & AI,Referral,2024-01,7000.0,,,,,False
+C0212,Starter,Fintech,Reseller,2025-04,4400.0,2025-04,,,,False
+C0213,Starter,SaaS,Reseller,2025-03,5400.0,,,,,False
+C0214,Growth,SaaS,Affiliate,2025-02,16400.0,,,,,False
+C0215,Starter,Fintech,Referral,2025-12,5900.0,2026-01,2026-06,2026-06,2026-09,False
+C0216,Starter,Cybersecurity,Referral,2024-03,6400.0,2024-07,2024-07,,,False
+C0217,Growth,SaaS,Co-sell,2025-07,14200.0,2025-07,2025-10,,,False
+C0218,Growth,Fintech,Referral,2025-12,17000.0,2026-05,2026-08,2026-09,2026-12,False
+C0219,Growth,Fintech,Reseller,2024-06,9400.0,,,,,False
+C0220,Starter,Fintech,Referral,2025-03,6500.0,2025-04,2025-07,,,False
+C0221,Growth,Cybersecurity,Reseller,2025-09,15900.0,2025-10,2025-11,,,False
+C0222,Starter,Cybersecurity,Affiliate,2025-07,7900.0,2025-08,2025-08,,,False
+C0223,Starter,Cybersecurity,Reseller,2025-10,4100.0,2025-10,2025-10,2025-10,2026-01,True
+C0224,Starter,Cybersecurity,Affiliate,2025-05,7800.0,2025-07,2025-07,2025-07,2025-10,False
+C0225,Growth,Data & AI,Reseller,2024-11,13700.0,2025-04,2025-07,2025-08,,False
+C0226,Starter,SaaS,Referral,2024-05,5900.0,2024-08,2024-09,2025-02,,False
+C0227,Growth,Fintech,Referral,2025-10,14600.0,2025-10,2025-10,,,False
+C0228,Growth,Fintech,Co-sell,2024-05,30500.0,,,,,False
+C0229,Growth,SaaS,Referral,2024-05,18100.0,,,,,False
+C0230,Growth,Marketing tech,Referral,2025-07,31400.0,2025-10,2025-12,2026-02,,False
+C0231,Growth,Marketing tech,Referral,2025-05,11900.0,2025-10,2026-01,,,False
+C0232,Starter,Fintech,Reseller,2025-09,5500.0,2026-01,2026-01,2026-04,2026-07,True
+C0233,Growth,Cybersecurity,Co-sell,2025-06,11000.0,2025-06,2025-06,2025-10,2025-12,True
+C0234,Growth,SaaS,Co-sell,2024-05,13300.0,2024-06,2024-06,2024-08,2024-11,True
+C0235,Growth,Marketing tech,Affiliate,2025-04,14500.0,2025-06,2025-10,2025-10,2026-01,True
+C0236,Growth,Marketing tech,Affiliate,2024-08,14500.0,2024-09,2024-09,,,False
+C0237,Enterprise,Cybersecurity,Referral,2024-03,55500.0,2024-06,2024-06,2024-08,2024-09,True
+C0238,Starter,Cybersecurity,Reseller,2025-03,6300.0,2025-03,2025-03,2025-04,2025-05,True
+C0239,Growth,Cybersecurity,Referral,2025-08,15100.0,2025-08,2025-10,,,False
+C0240,Growth,Marketing tech,Reseller,2025-10,10800.0,2025-12,2026-01,2026-02,,False
+C0241,Growth,Marketing tech,Referral,2025-11,17800.0,2025-12,2025-12,,,False
+C0242,Starter,Marketing tech,Referral,2025-02,6100.0,2025-06,2025-08,2025-09,2025-12,False
+C0243,Starter,Cybersecurity,Referral,2025-11,4900.0,2025-11,2025-11,,,False
+C0244,Growth,SaaS,Referral,2025-06,13100.0,2025-06,2025-08,2025-08,2025-09,False
+C0245,Starter,Cybersecurity,Referral,2024-12,6800.0,2025-03,2025-03,2025-03,2025-05,True
+C0246,Growth,Fintech,Referral,2024-09,17600.0,2024-11,2024-11,2025-02,,False
+C0247,Starter,Data & AI,Reseller,2024-05,5100.0,2024-05,2024-05,,,False
+C0248,Growth,Marketing tech,Referral,2025-04,9200.0,2025-08,2025-08,2025-11,,False
+C0249,Growth,Data & AI,Referral,2024-10,17500.0,,,,,False
+C0250,Starter,Fintech,Affiliate,2024-07,4400.0,,,,,False
+C0251,Enterprise,Marketing tech,Referral,2025-01,64700.0,2025-03,2025-03,2025-05,,False
+C0252,Enterprise,Data & AI,Referral,2024-04,49700.0,2024-05,2024-07,2024-09,2024-11,True
+C0253,Growth,Cybersecurity,Referral,2024-11,19900.0,2025-01,2025-01,,,False
+C0254,Enterprise,SaaS,Referral,2024-07,54400.0,2024-12,2025-01,,,False
+C0255,Starter,Fintech,Reseller,2025-08,5200.0,2025-12,2026-01,2026-03,,False
+C0256,Starter,SaaS,Reseller,2024-10,9400.0,2024-11,2024-12,,,False
+C0257,Growth,Cybersecurity,Co-sell,2024-08,18100.0,2024-12,2024-12,2024-12,2025-01,True
+C0258,Starter,Cybersecurity,Co-sell,2024-10,4800.0,2024-12,2025-02,,,False
+C0259,Growth,Marketing tech,Affiliate,2025-12,14400.0,2025-12,2025-12,2026-03,,False
+C0260,Growth,Data & AI,Referral,2025-06,20100.0,2025-08,,,,False
+C0261,Starter,Data & AI,Reseller,2024-11,8700.0,2025-02,2025-03,,,False
+C0262,Growth,Fintech,Referral,2024-08,12900.0,2025-01,2025-01,2025-01,2025-02,False
+C0263,Growth,Fintech,Referral,2024-01,16300.0,,,,,False
+C0264,Growth,SaaS,Co-sell,2024-06,25200.0,2024-11,2024-12,2024-12,2025-02,False
+C0265,Growth,Marketing tech,Referral,2025-02,16800.0,2025-06,2025-09,2026-02,2026-04,False
+C0266,Growth,Marketing tech,Co-sell,2024-12,21200.0,2024-12,,,,False
+C0267,Starter,Data & AI,Co-sell,2024-09,6300.0,2024-09,2024-11,2024-11,2025-02,False
+C0268,Starter,Data & AI,Reseller,2025-07,4000.0,,,,,False
+C0269,Starter,Fintech,Referral,2024-06,6700.0,2024-07,2024-10,2024-12,2025-03,True
+C0270,Growth,SaaS,Referral,2025-12,15900.0,2026-05,2026-07,,,False
+C0271,Starter,Marketing tech,Reseller,2024-02,6300.0,2024-02,2024-02,2024-02,2024-05,False
+C0272,Enterprise,Marketing tech,Referral,2024-05,43900.0,2024-06,2024-07,,,False
+C0273,Growth,Data & AI,Referral,2025-02,20200.0,,,,,False
+C0274,Starter,Marketing tech,Co-sell,2025-05,10500.0,2025-10,2025-12,,,False
+C0275,Growth,SaaS,Referral,2025-09,14000.0,2025-11,2025-11,,,False
+C0276,Growth,Cybersecurity,Referral,2025-08,16400.0,2025-12,2026-01,2026-03,2026-04,True
+C0277,Starter,Data & AI,Referral,2024-07,7400.0,2024-11,2024-12,2025-01,,False
+C0278,Enterprise,Cybersecurity,Reseller,2025-12,64700.0,2025-12,2026-01,2026-01,2026-03,False
+C0279,Growth,Data & AI,Affiliate,2025-08,19700.0,,,,,False
+C0280,Growth,Data & AI,Referral,2024-08,16700.0,,,,,False
+C0281,Starter,SaaS,Co-sell,2025-10,5100.0,2025-10,2025-10,2025-11,2025-12,True
+C0282,Starter,Data & AI,Referral,2024-04,12000.0,2024-06,2024-07,2024-07,,False
+C0283,Growth,SaaS,Referral,2025-01,22100.0,2025-04,2025-04,2025-05,2025-06,True
+C0284,Growth,Marketing tech,Referral,2024-11,26600.0,,,,,False
+C0285,Starter,Fintech,Referral,2024-02,8100.0,2024-06,2024-06,2024-07,2024-08,False
+C0286,Starter,SaaS,Reseller,2024-04,4800.0,2024-04,2024-05,2024-07,,False
+C0287,Growth,Cybersecurity,Referral,2024-10,22200.0,2024-10,2024-11,,,False
+C0288,Starter,SaaS,Reseller,2024-09,6000.0,2025-02,,,,False
+C0289,Starter,Cybersecurity,Reseller,2024-02,6200.0,2024-07,,,,False
+C0290,Growth,Fintech,Affiliate,2025-02,14400.0,2025-03,2025-04,2025-04,2025-06,True
+C0291,Starter,SaaS,Co-sell,2024-09,6600.0,2024-09,2024-11,,,False
+C0292,Growth,Marketing tech,Affiliate,2024-12,24900.0,2025-01,2025-01,2025-02,2025-05,False
+C0293,Growth,Fintech,Referral,2024-08,35500.0,2024-08,2024-08,,,False
+C0294,Growth,Fintech,Affiliate,2024-04,24200.0,2024-06,2024-07,2024-11,2025-01,True
+C0295,Enterprise,Marketing tech,Reseller,2024-08,67300.0,,,,,False
+C0296,Growth,Data & AI,Reseller,2024-07,15300.0,2024-08,,,,False
+C0297,Starter,Marketing tech,Affiliate,2024-02,6200.0,2024-04,2024-05,2024-06,2024-09,True
+C0298,Starter,Fintech,Co-sell,2024-03,5900.0,2024-07,2024-09,2024-10,2024-11,False
+C0299,Starter,SaaS,Co-sell,2024-05,3400.0,2024-05,2024-05,2024-06,2024-08,True
+C0300,Starter,Fintech,Referral,2024-02,9500.0,2024-06,2024-07,,,False
+C0301,Starter,Data & AI,Reseller,2024-07,6000.0,2024-08,2024-08,2024-12,2025-01,True
+C0302,Starter,Marketing tech,Reseller,2024-10,4700.0,2025-02,,,,False
+C0303,Growth,SaaS,Reseller,2024-12,17600.0,2024-12,2024-12,2025-02,2025-04,True
+C0304,Starter,Cybersecurity,Referral,2024-06,3200.0,,,,,False
+C0305,Starter,Marketing tech,Affiliate,2025-11,6500.0,2026-03,2026-06,,,False
+C0306,Growth,Data & AI,Affiliate,2024-04,12300.0,,,,,False
+C0307,Growth,Fintech,Affiliate,2025-06,25000.0,,,,,False
+C0308,Enterprise,SaaS,Co-sell,2024-07,72200.0,,,,,False
+C0309,Starter,SaaS,Reseller,2025-08,5400.0,2025-08,2025-09,2025-12,2026-02,True
+C0310,Starter,Fintech,Affiliate,2024-05,4000.0,2024-08,2024-11,,,False
+C0311,Starter,Cybersecurity,Affiliate,2024-04,6400.0,,,,,False
+C0312,Starter,Marketing tech,Referral,2024-03,7300.0,,,,,False
+C0313,Growth,Cybersecurity,Reseller,2024-07,20200.0,2024-08,2024-08,2024-12,2025-01,True
+C0314,Starter,SaaS,Referral,2025-02,5500.0,2025-04,2025-04,2025-05,2025-08,True
+C0315,Starter,Cybersecurity,Co-sell,2024-12,4700.0,2025-01,2025-01,2025-06,2025-08,True
+C0316,Starter,Data & AI,Referral,2024-01,5100.0,,,,,False
+C0317,Starter,Cybersecurity,Reseller,2025-12,5400.0,2025-12,2025-12,2026-04,2026-06,True
+C0318,Growth,Marketing tech,Referral,2024-05,13400.0,2024-05,2024-06,2024-06,,False
+C0319,Growth,Marketing tech,Affiliate,2025-05,17700.0,2025-06,2025-08,2025-09,2025-10,False
+C0320,Starter,Data & AI,Referral,2025-01,4300.0,2025-04,2025-05,,,False
+C0321,Growth,Data & AI,Referral,2024-03,23900.0,,,,,False
+C0322,Enterprise,Fintech,Affiliate,2024-06,35800.0,2024-07,2024-09,2025-02,2025-03,False
+C0323,Starter,Marketing tech,Reseller,2025-04,5000.0,2025-06,2025-06,2025-07,2025-10,True
+C0324,Enterprise,Fintech,Affiliate,2025-08,53700.0,2025-08,2025-10,2026-01,,False
+C0325,Enterprise,Data & AI,Referral,2024-05,54300.0,2024-06,2024-06,,,False
+C0326,Growth,Cybersecurity,Affiliate,2024-02,20800.0,2024-05,2024-05,2024-07,2024-10,True
+C0327,Starter,SaaS,Affiliate,2025-06,6600.0,2025-06,2025-07,2025-09,2025-10,False
+C0328,Enterprise,Fintech,Co-sell,2025-11,77200.0,,,,,False
+C0329,Enterprise,Fintech,Reseller,2025-01,68600.0,2025-04,2025-04,2025-06,,False
+C0330,Starter,Fintech,Reseller,2025-06,6400.0,2025-06,,,,False
+C0331,Growth,Marketing tech,Referral,2025-05,24500.0,2025-05,2025-05,2025-06,2025-08,True
+C0332,Starter,SaaS,Referral,2025-03,5300.0,2025-03,2025-03,2025-06,2025-07,True
+C0333,Starter,Fintech,Reseller,2024-01,8800.0,2024-02,2024-04,2024-05,2024-06,False
+C0334,Starter,Data & AI,Co-sell,2025-03,7700.0,2025-03,2025-05,2025-06,2025-07,True
+C0335,Growth,Cybersecurity,Reseller,2024-01,21500.0,,,,,False
+C0336,Starter,Marketing tech,Reseller,2025-11,3900.0,2025-12,2026-01,2026-06,2026-08,True
+C0337,Starter,SaaS,Reseller,2024-04,6000.0,2024-06,2024-09,,,False
+C0338,Enterprise,Fintech,Referral,2024-03,73800.0,2024-04,2024-05,2024-10,2024-11,False
+C0339,Growth,SaaS,Reseller,2024-02,23800.0,2024-03,2024-03,2024-04,,False
+C0340,Growth,SaaS,Affiliate,2025-12,19500.0,2025-12,2026-05,2026-06,2026-09,True
+C0341,Starter,Data & AI,Reseller,2024-11,6500.0,2025-02,2025-05,2025-06,2025-07,True
+C0342,Growth,Fintech,Referral,2024-01,18200.0,2024-01,2024-01,2024-02,2024-05,False
+C0343,Enterprise,Marketing tech,Referral,2025-10,99900.0,2025-11,2026-02,,,False
+C0344,Starter,Cybersecurity,Referral,2025-09,4200.0,2026-02,2026-03,,,False
+C0345,Growth,Marketing tech,Reseller,2025-04,21800.0,,,,,False
+C0346,Starter,SaaS,Reseller,2024-11,7500.0,,,,,False
+C0347,Enterprise,Cybersecurity,Co-sell,2025-03,58600.0,2025-04,2025-05,,,False
+C0348,Enterprise,SaaS,Co-sell,2024-03,67800.0,2024-04,2024-04,2024-05,2024-06,True
+C0349,Growth,Marketing tech,Affiliate,2024-02,18100.0,,,,,False
+C0350,Starter,Data & AI,Referral,2024-08,8600.0,2024-10,2024-12,2025-01,2025-02,True
+C0351,Enterprise,Fintech,Referral,2024-09,76000.0,2024-09,2024-10,2024-10,2024-12,True
+C0352,Growth,Data & AI,Affiliate,2025-02,17000.0,2025-04,2025-05,,,False
+C0353,Starter,Data & AI,Referral,2025-03,7300.0,2025-03,2025-05,,,False
+C0354,Growth,Cybersecurity,Co-sell,2024-04,10000.0,2024-04,2024-04,,,False
+C0355,Starter,Cybersecurity,Referral,2025-05,11400.0,2025-05,2025-06,2025-07,2025-09,True
+C0356,Enterprise,Data & AI,Co-sell,2025-09,43000.0,2025-11,,,,False
+C0357,Growth,Fintech,Referral,2024-07,23300.0,2024-10,2024-12,2025-02,2025-04,True
+C0358,Starter,SaaS,Referral,2025-05,5400.0,2025-07,2025-11,2026-04,2026-07,True
+C0359,Growth,Marketing tech,Referral,2024-05,25000.0,,,,,False
+C0360,Growth,Fintech,Referral,2025-02,17200.0,,,,,False
+C0361,Growth,Cybersecurity,Referral,2025-09,29000.0,,,,,False
+C0362,Enterprise,Marketing tech,Co-sell,2024-03,57100.0,2024-04,2024-06,2024-08,2024-09,True
+C0363,Growth,Marketing tech,Referral,2024-08,13700.0,2024-08,2024-08,2024-11,2025-02,True
+C0364,Growth,Marketing tech,Reseller,2025-08,22200.0,,,,,False
+C0365,Enterprise,SaaS,Referral,2025-08,112100.0,2025-09,2025-09,2026-02,2026-03,True
+C0366,Growth,Fintech,Reseller,2025-04,20400.0,,,,,False
+C0367,Starter,SaaS,Reseller,2024-10,5800.0,2024-10,2025-03,,,False
+C0368,Growth,Data & AI,Reseller,2025-06,31400.0,2025-07,,,,False
+C0369,Growth,Marketing tech,Reseller,2024-07,16300.0,,,,,False
+C0370,Growth,Data & AI,Affiliate,2025-10,21000.0,2025-11,2025-11,2026-01,2026-04,True
+C0371,Starter,SaaS,Reseller,2025-03,5800.0,,,,,False
+C0372,Enterprise,Cybersecurity,Affiliate,2025-03,67500.0,,,,,False
+C0373,Growth,Marketing tech,Referral,2025-04,14400.0,2025-04,2025-05,2025-05,2025-08,True
+C0374,Enterprise,Cybersecurity,Referral,2024-03,71500.0,2024-04,2024-07,2024-08,2024-10,False
+C0375,Growth,Cybersecurity,Referral,2024-09,13100.0,2024-11,2024-11,2025-01,,False
+C0376,Growth,Data & AI,Affiliate,2025-03,21500.0,2025-07,2025-08,2025-09,2025-11,False
+C0377,Starter,Cybersecurity,Referral,2025-12,9300.0,2026-02,2026-03,2026-06,2026-07,True
+C0378,Enterprise,Cybersecurity,Reseller,2024-06,63700.0,2024-10,2024-10,,,False
+C0379,Growth,Fintech,Co-sell,2025-11,15600.0,2025-12,2025-12,2026-01,2026-02,False
+C0380,Enterprise,SaaS,Referral,2025-07,103800.0,,,,,False
+C0381,Growth,Cybersecurity,Reseller,2024-04,17500.0,2024-04,2024-04,2024-04,2024-06,True
+C0382,Starter,Cybersecurity,Co-sell,2024-06,4400.0,,,,,False
+C0383,Starter,Data & AI,Referral,2024-01,7800.0,,,,,False
+C0384,Growth,Fintech,Co-sell,2024-03,18200.0,2024-04,,,,False
+C0385,Starter,Marketing tech,Referral,2024-05,3700.0,2024-05,2024-07,2024-12,,False
+C0386,Growth,Data & AI,Referral,2024-07,20500.0,,,,,False
+C0387,Starter,Fintech,Referral,2024-05,5400.0,2024-09,2024-11,2025-02,2025-05,True
+C0388,Growth,Cybersecurity,Co-sell,2024-01,23500.0,,,,,False
+C0389,Starter,Marketing tech,Reseller,2025-12,5500.0,2026-01,2026-02,2026-06,2026-08,True
+C0390,Starter,Cybersecurity,Reseller,2025-05,5300.0,2025-08,,,,False
+C0391,Growth,Fintech,Co-sell,2024-04,19200.0,2024-05,2024-05,2024-06,2024-09,True
+C0392,Starter,Cybersecurity,Referral,2025-05,6100.0,2025-05,2025-06,2025-07,2025-10,True
+C0393,Growth,Data & AI,Co-sell,2025-05,13800.0,2025-08,2025-08,,,False
+C0394,Starter,Data & AI,Reseller,2025-04,6100.0,,,,,False
+C0395,Starter,Cybersecurity,Referral,2025-02,4300.0,2025-02,2025-06,,,False
+C0396,Starter,SaaS,Co-sell,2024-04,5700.0,,,,,False
+C0397,Enterprise,SaaS,Affiliate,2024-05,78300.0,2024-05,2024-09,2024-09,2024-11,True
+C0398,Growth,SaaS,Referral,2025-09,20600.0,2025-09,2025-09,2026-02,2026-04,True
+C0399,Enterprise,Fintech,Reseller,2025-04,47900.0,2025-04,2025-04,,,False
+C0400,Growth,SaaS,Referral,2025-01,15300.0,2025-03,2025-04,,,False
+C0401,Starter,Cybersecurity,Referral,2024-06,4900.0,,,,,False
+C0402,Starter,SaaS,Referral,2025-11,7200.0,2025-11,2025-11,,,False
+C0403,Starter,Cybersecurity,Co-sell,2024-04,5500.0,2024-08,2025-01,2025-02,,False
+C0404,Starter,SaaS,Referral,2025-09,7000.0,2026-01,,,,False
+C0405,Growth,Marketing tech,Reseller,2024-06,22500.0,2024-11,2025-03,,,False
+C0406,Growth,Cybersecurity,Affiliate,2025-08,23600.0,,,,,False
+C0407,Starter,Marketing tech,Referral,2024-05,5600.0,2024-05,2024-07,2024-11,2025-01,False
+C0408,Growth,SaaS,Co-sell,2025-01,16500.0,2025-01,2025-01,2025-02,2025-04,True
+C0409,Starter,Marketing tech,Reseller,2025-03,7700.0,2025-03,2025-03,,,False
+C0410,Growth,Marketing tech,Referral,2025-04,19900.0,2025-09,2025-12,2026-02,2026-03,True
+C0411,Starter,SaaS,Co-sell,2024-07,5800.0,2024-09,2024-10,2024-10,2024-12,True
+C0412,Starter,Marketing tech,Reseller,2025-08,6400.0,2025-12,,,,False
+C0413,Enterprise,Fintech,Referral,2024-02,54700.0,2024-02,2024-04,2024-05,2024-06,False
+C0414,Growth,SaaS,Affiliate,2025-07,25400.0,2025-08,2026-01,,,False
+C0415,Starter,SaaS,Referral,2025-10,7900.0,,,,,False
+C0416,Growth,Fintech,Referral,2025-05,13500.0,2025-09,2025-09,2025-10,2025-12,True
+C0417,Starter,Cybersecurity,Co-sell,2024-02,7000.0,,,,,False
+C0418,Starter,Fintech,Co-sell,2025-08,4400.0,2025-10,2025-10,2025-12,2026-01,True
+C0419,Starter,Data & AI,Referral,2024-03,5400.0,2024-03,2024-03,2024-03,,False
+C0420,Growth,Fintech,Referral,2025-07,29500.0,2025-08,,,,False

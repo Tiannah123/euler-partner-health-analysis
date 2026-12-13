@@ -1,0 +1,179 @@
+{
+  "customers": 420,
+  "usage_rows": 8450,
+  "renewal_decisions": 541,
+  "latest_month": "2026-11",
+  "nrr": 86.4,
+  "grr": 79.3,
+  "logo_retention": 74.9,
+  "funnel": {
+    "Signed up": [
+      420,
+      100.0
+    ],
+    "Connected CRM": [
+      338,
+      80.5
+    ],
+    "Invited first partner": [
+      310,
+      73.8
+    ],
+    "First deal registered": [
+      219,
+      52.1
+    ],
+    "First partner payout": [
+      183,
+      43.6
+    ]
+  },
+  "ttfd": {
+    "1. First deal within 90 days": [
+      61,
+      77.0
+    ],
+    "2. First deal in 4-6 months": [
+      88,
+      79.5
+    ],
+    "3. First deal after 6 months": [
+      59,
+      72.9
+    ],
+    "4. No partner deal yet": [
+      196,
+      46.4
+    ]
+  },
+  "weights_v1": {
+    "partner_activity": 0.35,
+    "product_adoption": 0.25,
+    "value_delivered": 0.25,
+    "relationship": 0.15
+  },
+  "weights_v2": {
+    "partner_activity": 0.15,
+    "product_adoption": 0.37,
+    "value_delivered": 0.12,
+    "relationship": 0.36
+  },
+  "auc_v1": 0.765,
+  "auc_v2": 0.777,
+  "band_v1": {
+    "Green (70+)": [
+      115,
+      8.7
+    ],
+    "Yellow (40-69)": [
+      169,
+      16.6
+    ],
+    "Red (<40)": [
+      257,
+      44.7
+    ]
+  },
+  "band_v2": {
+    "Green (70+)": [
+      153,
+      7.2
+    ],
+    "Yellow (40-69)": [
+      163,
+      19.0
+    ],
+    "Red (<40)": [
+      225,
+      49.3
+    ]
+  },
+  "upcoming_customers": 67,
+  "upcoming_arr": {
+    "Green (70+)": 466900.0,
+    "Yellow (40-69)": 434500.0,
+    "Red (<40)": 596200.0
+  },
+  "at_risk": [
+    {
+      "customer_id": "C0395",
+      "plan": "Starter",
+      "arr": 4300.0,
+      "score": 0.0,
+      "band": "Red (<40)",
+      "main_risk": "No payouts or partner revenue"
+    },
+    {
+      "customer_id": "C0335",
+      "plan": "Growth",
+      "arr": 9800.0,
+      "score": 4.0,
+      "band": "Red (<40)",
+      "main_risk": "Few active partners / deals"
+    },
+    {
+      "customer_id": "C0011",
+      "plan": "Enterprise",
+      "arr": 59100.0,
+      "score": 11.0,
+      "band": "Red (<40)",
+      "main_risk": "Few active partners / deals"
+    },
+    {
+      "customer_id": "C0194",
+      "plan": "Growth",
+      "arr": 19700.0,
+      "score": 12.0,
+      "band": "Red (<40)",
+      "main_risk": "Many support tickets / fewer seats"
+    },
+    {
+      "customer_id": "C0160",
+      "plan": "Starter",
+      "arr": 6000.0,
+      "score": 13.0,
+      "band": "Red (<40)",
+      "main_risk": "No payouts or partner revenue"
+    },
+    {
+      "customer_id": "C0157",
+      "plan": "Starter",
+      "arr": 5600.0,
+      "score": 13.0,
+      "band": "Red (<40)",
+      "main_risk": "Few active partners / deals"
+    },
+    {
+      "customer_id": "C0155",
+      "plan": "Starter",
+      "arr": 7500.0,
+      "score": 13.0,
+      "band": "Red (<40)",
+      "main_risk": "Low product usage"
+    },
+    {
+      "customer_id": "C0315",
+      "plan": "Starter",
+      "arr": 4700.0,
+      "score": 16.0,
+      "band": "Red (<40)",
+      "main_risk": "Low product usage"
+    },
+    {
+      "customer_id": "C0141",
+      "plan": "Growth",
+      "arr": 12700.0,
+      "score": 17.0,
+      "band": "Red (<40)",
+      "main_risk": "Few active partners / deals"
+    },
+    {
+      "customer_id": "C0095",
+      "plan": "Enterprise",
+      "arr": 69900.0,
+      "score": 18.0,
+      "band": "Red (<40)",
+      "main_risk": "Low product usage"
+    }
+  ]
+}

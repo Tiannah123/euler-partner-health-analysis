@@ -1,0 +1,48 @@
+customer_id,plan,arr,score,band,main_risk
+C0395,Starter,4300.0,0.0,Red (<40),No payouts or partner revenue
+C0335,Growth,9800.0,4.0,Red (<40),Few active partners / deals
+C0011,Enterprise,59100.0,11.0,Red (<40),Few active partners / deals
+C0194,Growth,19700.0,12.0,Red (<40),Many support tickets / fewer seats
+C0160,Starter,6000.0,13.0,Red (<40),No payouts or partner revenue
+C0157,Starter,5600.0,13.0,Red (<40),Few active partners / deals
+C0155,Starter,7500.0,13.0,Red (<40),Low product usage
+C0315,Starter,4700.0,16.0,Red (<40),Low product usage
+C0141,Growth,12700.0,17.0,Red (<40),Few active partners / deals
+C0095,Enterprise,69900.0,18.0,Red (<40),Low product usage
+C0329,Enterprise,48500.0,19.0,Red (<40),Low product usage
+C0270,Growth,15900.0,19.0,Red (<40),No payouts or partner revenue
+C0174,Growth,14100.0,19.0,Red (<40),Many support tickets / fewer seats
+C0151,Starter,7100.0,20.0,Red (<40),No payouts or partner revenue
+C0339,Growth,23800.0,22.0,Red (<40),Many support tickets / fewer seats
+C0031,Starter,4400.0,22.0,Red (<40),Few active partners / deals
+C0152,Starter,5800.0,23.0,Red (<40),No payouts or partner revenue
+C0143,Growth,13800.0,24.0,Red (<40),Low product usage
+C0050,Starter,5200.0,25.0,Red (<40),Low product usage
+C0352,Growth,24800.0,26.0,Red (<40),No payouts or partner revenue
+C0263,Growth,10600.0,29.0,Red (<40),Few active partners / deals
+C0273,Growth,20200.0,30.0,Red (<40),Few active partners / deals
+C0065,Enterprise,101400.0,30.0,Red (<40),No payouts or partner revenue
+C0066,Growth,18300.0,32.0,Red (<40),Few active partners / deals
+C0215,Starter,5900.0,36.0,Red (<40),Many support tickets / fewer seats
+C0010,Growth,18200.0,38.0,Red (<40),No payouts or partner revenue
+C0413,Enterprise,54700.0,39.0,Red (<40),Many support tickets / fewer seats
+C0149,Starter,4200.0,40.0,Red (<40),No payouts or partner revenue
+C0136,Enterprise,57200.0,40.0,Yellow (40-69),Many support tickets / fewer seats
+C0377,Starter,9300.0,45.0,Yellow (40-69),Low product usage
+C0326,Growth,29900.0,47.0,Yellow (40-69),Many support tickets / fewer seats
+C0029,Growth,10500.0,48.0,Yellow (40-69),No payouts or partner revenue
+C0389,Starter,5500.0,52.0,Yellow (40-69),Low product usage
+C0218,Growth,17000.0,54.0,Yellow (40-69),No payouts or partner revenue
+C0196,Enterprise,56800.0,56.0,Yellow (40-69),Low product usage
+C0059,Growth,17300.0,60.0,Yellow (40-69),No payouts or partner revenue
+C0190,Growth,30600.0,62.0,Yellow (40-69),No payouts or partner revenue
+C0303,Growth,17600.0,62.0,Yellow (40-69),Low product usage
+C0333,Starter,8800.0,63.0,Yellow (40-69),Many support tickets / fewer seats
+C0127,Growth,18800.0,63.0,Yellow (40-69),No payouts or partner revenue
+C0206,Growth,21400.0,64.0,Yellow (40-69),Low product usage
+C0015,Growth,18100.0,65.0,Yellow (40-69),No payouts or partner revenue
+C0400,Growth,17800.0,65.0,Yellow (40-69),No payouts or partner revenue
+C0135,Starter,10600.0,67.0,Yellow (40-69),Few active partners / deals
+C0251,Enterprise,64700.0,67.0,Yellow (40-69),No payouts or partner revenue
+C0408,Growth,16500.0,68.0,Yellow (40-69),Low product usage
+C0242,Starter,6100.0,69.0,Yellow (40-69),Many support tickets / fewer seats
